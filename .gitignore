@@ -1,0 +1,10 @@
+wp-admin/
+wp-includes/
+*.php
+!wp-content/
+index.php
+license.txt
+readme.html
+wp-config-sample.php
+# wp-config.php ko exclude karna security ke liye behtar hai
+wp-config.php
