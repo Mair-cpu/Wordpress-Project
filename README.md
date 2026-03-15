@@ -1,41 +1,43 @@
-# 🌐 WordPress Project
+# WordPress Development Project
 
-Welcome to my WordPress project repository! This repository contains a complete backup of my WordPress site, including themes, plugins, and media uploads.
+A comprehensive repository showcasing a custom WordPress installation, featuring localized development configurations, theme assets, and plugin management.
 
-## 📺 Project Walkthrough (Video Demo)
+## 📺 Project Walkthrough
 
-Aap is image par click karke mera complete project walkthrough dekh sakte hain:
+Watch the full demonstration of this project on YouTube by clicking the preview image below:
 
 [![Watch the Video](https://img.youtube.com/vi/F03zwMFlYtA/0.jpg)](https://www.youtube.com/watch?v=F03zwMFlYtA)
 
-*Click the image above to watch the demo on YouTube.*
+*Link: [YouTube Project Demo](https://www.youtube.com/watch?v=F03zwMFlYtA)*
 
 ---
 
-## 🚀 Project Overview
-This project is a custom WordPress setup. It showcases my ability to develop, manage, and version-control a CMS-based website using Git and GitHub in a macOS environment.
+## 🚀 Overview
+This repository serves as a professional backup and version-control demonstration for a WordPress-based web application. Developed within a **macOS (M1)** environment, it illustrates the workflow of managing CMS assets using Git.
 
-## 📂 Repository Structure
-* **wp-content/**: Contains all custom themes, plugins, and media files.
-* **Database/**: (Optional) SQL export of the site's database.
-* **Screenshots/**: Visual preview of the website's main pages.
+## 📂 Core Structure
+* **/wp-content**: Includes all custom themes, active plugins, and media uploads.
+* **/assets**: Dedicated folder for project documentation and screenshots.
+* **Database**: SQL exports for local environment restoration.
 
-## 🛠️ Features
-* **Responsive Design**: Looks great on Mobile, Tablet, and Desktop.
-* **Custom Configurations**: Tailored WordPress environment.
-* **Optimized Assets**: Media and files managed for performance.
-* **Version Control**: Managed professionally using Git.
+## 🛠️ Key Features
+* **Responsive Architecture**: Fully optimized for seamless viewing across mobile, tablet, and desktop devices.
+* **Version Controlled**: Structured commit history for tracking developmental changes.
+* **Custom Configuration**: Tailored environment settings for performance and scalability.
+* **Asset Optimization**: Efficient management of media and plugin dependencies.
 
-## 💻 How to Set Up Locally
-To run this project on your local machine:
+## 💻 Local Installation Guide
 
-1.  **Clone the repository:**
+To deploy this project on your local server (XAMPP, LocalWP, or MAMP), follow these steps:
+
+1.  **Clone the Repository:**
     ```bash
     git clone [https://github.com/Mair-cpu/Wordpress-Project.git](https://github.com/Mair-cpu/Wordpress-Project.git)
     ```
-2.  **Move files:** Copy the contents to your local server folder (e.g., `htdocs` or `public_html`).
-3.  **Database**: Import your WordPress database.
-4.  **Config**: Update `wp-config.php` with your local database details.
+2.  **File Deployment:** Transfer the repository contents to your local server's root directory (e.g., `htdocs` or `public_html`).
+3.  **Database Migration:** Import the provided SQL file into your local database manager (phpMyAdmin).
+4.  **Configuration:** Update the `wp-config.php` file with your local database credentials (DB_NAME, DB_USER, DB_PASSWORD).
 
 ---
-**Developed by [Mair-cpu](https://github.com/Mair-cpu)**
+**Maintainer:** [Mair-cpu](https://github.com/Mair-cpu)  
+**License:** MIT License
